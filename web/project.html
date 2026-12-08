@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project · House walkthroughs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/app.css">
+    <script type="module" src="/project.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/">House walkthroughs</a></header>
+    <main id="main" class="page">
+      <nav aria-label="Breadcrumb"><a href="/">← All projects</a></nav>
+      <header class="page-heading">
+        <p class="eyebrow">Explore the details</p>
+        <h1 id="project-name">Project</h1>
+        <p>Follow the plans as they evolve, or step into the latest version.</p>
+        <a id="walk-latest" class="button primary" hidden>Walk through latest</a>
+      </header>
+      <section aria-labelledby="versions-heading">
+        <h2 id="versions-heading">Versions</h2>
+        <p id="project-status" class="status" role="status" aria-live="polite">Loading project…</p>
+        <button id="retry-project" type="button" hidden>Retry</button>
+        <ul id="versions" class="version-list" aria-label="Project versions" aria-busy="true"></ul>
+      </section>
+      <noscript><p>Please enable JavaScript to load this project and its versions.</p></noscript>
+    </main>
+  </body>
+</html>

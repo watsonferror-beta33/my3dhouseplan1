@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Plot 28 House Walkthrough</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/viewer.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+  <script type="module" src="/viewer.js"></script>
+</head>
+<body>
+  <main id="house" aria-label="House model"></main>
+  <div id="load" class="ui" role="status" aria-live="polite">
+    <p id="loading-message">Loading the house model…</p>
+    <div id="load-error" class="card hide"><h2>The house couldn’t load</h2><p>Please check your connection and try again. If it still doesn’t load, check that this project and version exist.</p><button id="retry" type="button">Retry</button></div>
+  </div>
+  <div id="viewer-ui" class="hide" inert>
+    <nav id="app-bar" class="ui card" aria-label="Version and editing">
+      <a id="project-link" href="/">← Project</a>
+      <select id="version-picker" aria-label="Version"></select>
+      <span id="unsaved" hidden title="Unsaved changes">● <span>Unsaved changes</span></span>
+      <button id="copy-link">Copy link</button>
+      <button id="edit-toggle" aria-expanded="false" aria-controls="editor">Edit</button>
+    </nav>
+    <p id="app-status" class="ui card hide" role="status" aria-live="polite"></p>
+    <input id="share-url" class="ui card" aria-label="Share link — copy this address" type="url" readonly hidden>
+    <div id="title" class="ui card"><h1>Plot 28, Yafa Springs</h1><p>Concept plan, 17.08.26 · Ground, first floor and terrace</p></div>
+    <div id="ctrl" class="ui">
+      <div class="row card"><button id="bWalk" class="on" aria-pressed="true">Walk</button><button id="bOver" aria-pressed="false">Overview</button></div>
+      <div class="row card hide" id="floors"><button data-f="0" aria-pressed="false">Ground</button><button data-f="1" aria-pressed="false">First</button><button data-f="2" class="on" aria-pressed="true">Roof</button></div>
+      <select id="goto" aria-label="Go to a room"><option value="">Go to a room…</option></select>
+      <button id="bElec" aria-expanded="false" aria-controls="elec" hidden>Electrical</button>
+      <div id="elec" class="card hide">
+        <b>Ground floor electrical</b>
+        <div class="seg" role="group" aria-label="Electrical view"><button data-m="off" class="on" aria-pressed="true">Off</button><button data-m="pts" aria-pressed="false">Points</button><button data-m="wire" aria-pressed="false">Wiring</button></div>
+        <label><input type="checkbox" id="tLab" checked>Labels with heights</label>
+        <label><input type="checkbox" id="tFur">Hide furniture</label>
+        <label><input type="checkbox" id="tX">See-through walls</label>
+        <ul><li><i style="background:#E8A33A"></i>Lights</li><li><i style="background:#2F6FD6"></i>Fans and exhaust</li><li><i style="background:#D23B3B"></i>Sockets, AC and heater</li><li><i style="background:#2E9E5B"></i>Main feed from the DB</li></ul>
+        <small id="ecount"></small>
+        <small>Points follow the electrical layout of 07.12.26. Mounting heights are typical ones; confirm them with your electrician.</small>
+      </div>
+    </div>
+    <div id="room" class="ui card hide" role="status" aria-live="polite"><b>Outside</b><span>Plot 42'-0" frontage</span></div>
+    <div id="hint" class="ui card hide">Drag to look · ←/→ turn · ↑/↓ walk · or use the pad</div>
+    <section id="editor" class="ui card hide" aria-labelledby="editor-heading">
+      <header><h2 id="editor-heading">Make it yours</h2><button id="close-editor" aria-label="Close editor">×</button></header>
+      <p class="editor-note">Edits stay here until you save a new version. The opened version never changes.</p>
+      <fieldset id="edit-fields">
+        <div class="seg" role="tablist" aria-label="Edit house"><button id="colours-tab" role="tab" aria-controls="colours" aria-selected="true" tabindex="0">Colours</button><button id="furniture-tab" role="tab" aria-controls="furniture" aria-selected="false" tabindex="-1">Furniture</button></div>
+        <div id="colours" role="tabpanel" aria-labelledby="colours-tab"><details id="pal" open><summary>Paint &amp; finishes</summary><ul></ul></details></div>
+        <div id="furniture" role="tabpanel" aria-labelledby="furniture-tab" hidden>
+          <p>Tap a piece in the house, or choose one below. Dragging still looks around.</p>
+          <label for="furniture-picker">Furniture piece</label><select id="furniture-picker"><option value="">Select furniture…</option></select>
+          <p id="selection-name" role="status" aria-live="polite">No furniture selected</p>
+          <fieldset id="furniture-actions" disabled>
+            <legend>Move 0.5 ft along the plan axes</legend>
+            <div class="move-grid"><span></span><button data-move="ArrowUp" aria-label="Move north 0.5 ft">↑</button><span></span><button data-move="ArrowLeft" aria-label="Move west 0.5 ft">←</button><span>0.5 ft</span><button data-move="ArrowRight" aria-label="Move east 0.5 ft">→</button><span></span><button data-move="ArrowDown" aria-label="Move south 0.5 ft">↓</button><span></span></div>
+            <p class="editor-note">Arrow keys move the selected piece, too.</p>
+            <div class="editor-actions"><button id="rotate-furniture">Rotate 90°</button><button id="delete-furniture">Delete</button></div>
+          </fieldset>
+        </div>
+        <form id="save-form"><label for="version-label">New version label</label><input id="version-label" name="label" type="text" placeholder="e.g. Green living room" required><button id="save-version" type="submit" disabled>Save as new version</button></form>
+      </fieldset>
+      <p id="save-status" role="status" aria-live="polite"></p>
+      <p class="editor-note">No sign-in yet: anyone with a link can save a new version.</p>
+    </section>
+    <div id="pad" class="ui card hide" role="group" aria-label="Move and turn"><span></span><button data-k="BtnF" aria-label="Step forward">▲</button><span></span><button data-k="BtnL" aria-label="Turn left">↺</button><button id="spin" aria-label="Look all around" aria-pressed="false">360°</button><button data-k="BtnR" aria-label="Turn right">↻</button><span></span><button data-k="BtnB" aria-label="Step back">▼</button><span></span></div>
+  </div>
+  <div id="start" class="ui hide" role="dialog" aria-modal="true" aria-labelledby="start-heading"><div class="card">
+    <h2 id="start-heading">Walk through your house</h2>
+    <p>Built from the three plan sheets with every room at its drawn size, furnished as drawn, and painted in the colours from your photos.</p>
+    <ul id="howto"><li>Drag anywhere to look around</li><li>W/S or ↑/↓ to walk, ←/→ or Q/E to turn, A/D to sidestep, Shift to run</li><li>Or use the arrow pad at the bottom right; 360° turns you all the way around</li><li>Use “Go to a room” to jump, or Overview to see each floor from above</li></ul>
+    <button id="go">Start at the front door</button>
+  </div></div>
+</body>
+</html>

@@ -1,0 +1,6754 @@
+{
+  "schema": "ops-v1",
+  "units": "ft",
+  "levels": {
+    "L0": 1.5,
+    "L1": 11.5,
+    "L2": 21.5,
+    "H": 10
+  },
+  "palette": {
+    "wall": "#efe7da",
+    "terra": "#a8705a",
+    "ceil": "#f5efe4",
+    "slat": "#d8c3a5",
+    "rust": "#8e4a2e",
+    "walnut": "#6b4a33",
+    "trim": "#f7f5f0",
+    "cream": "#f3ece0",
+    "fabric": "#d6c7b0",
+    "stone": "#b9afa2",
+    "quartz": "#ece7df",
+    "steel": "#bfc3c6",
+    "black": "#262321",
+    "green": "#6e8b5a",
+    "pot": "#b0674c"
+  },
+  "ops": [
+    [
+      "mesh",
+      {
+        "group": "site",
+        "args": [],
+        "transform": {
+          "position": [
+            0,
+            0.02,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#cbc2b4",
+            "side": 2
+          }
+        },
+        "geometry": {
+          "type": "ShapeGeometry",
+          "args": [
+            {
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  42,
+                  0
+                ],
+                [
+                  42,
+                  40
+                ],
+                [
+                  8.58,
+                  40
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ],
+          "rotationX": 1.5707963267948966
+        }
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": "site",
+        "args": [
+          -200,
+          -200,
+          250,
+          250,
+          -0.02,
+          null
+        ],
+        "transform": {
+          "position": [
+            25,
+            -0.02,
+            25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#a3b486"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          -200,
+          -0.01,
+          -16,
+          250,
+          0.03,
+          -2,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#55575a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            25,
+            0.009999999999999998,
+            -9
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#55575a"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          -200,
+          -0.01,
+          -2,
+          250,
+          0.2,
+          0,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#bdb8b0"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            25,
+            0.095,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#bdb8b0"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          2,
+          0,
+          0,
+          17.5,
+          0.06,
+          16.5,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#a9a399"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            9.75,
+            0.03,
+            8.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#a9a399"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          23,
+          0,
+          -0.4,
+          42.4,
+          4,
+          0,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            32.7,
+            2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          0,
+          0,
+          -0.4,
+          1.5,
+          4,
+          0,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            0.75,
+            2,
+            -0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          23,
+          -0.4,
+          42.4,
+          0,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          42,
+          0,
+          0,
+          42.4,
+          4,
+          40.4,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            42.2,
+            2,
+            20.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          42,
+          0,
+          42.4,
+          40.4,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          8.58,
+          0,
+          40,
+          42.4,
+          4,
+          40.4,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            25.49,
+            2,
+            40.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          8.58,
+          40,
+          42.4,
+          40.4,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": "site",
+        "args": [
+          -0.2,
+          0,
+          0,
+          0.2,
+          4,
+          40.909857002927794,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            4.29,
+            2,
+            20
+          ],
+          "rotation": [
+            0,
+            0.21129820227440965,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          -0.17099999999999999,
+          0,
+          0.529,
+          4,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          0.6870000000000002,
+          4,
+          1.3870000000000002,
+          8,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          1.545,
+          8,
+          2.245,
+          12,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          2.403,
+          12,
+          3.103,
+          16,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          3.2609999999999997,
+          16,
+          3.961,
+          20,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          4.119,
+          20,
+          4.818999999999999,
+          24,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          4.977,
+          24,
+          5.677,
+          28,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          5.835,
+          28,
+          6.534999999999999,
+          32,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          6.693000000000001,
+          32,
+          7.393000000000001,
+          36,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          7.551,
+          36,
+          8.251,
+          40,
+          0,
+          4
+        ]
+      }
+    ],
+    [
+      "car",
+      {
+        "group": "site",
+        "args": [
+          3,
+          3,
+          8.6,
+          17,
+          15329766
+        ]
+      }
+    ],
+    [
+      "car",
+      {
+        "group": "site",
+        "args": [
+          10,
+          3,
+          15.6,
+          17,
+          9344668
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": "site",
+        "args": [
+          40.6,
+          1.4,
+          0,
+          1.2
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": "site",
+        "args": [
+          1.2,
+          1.4,
+          0,
+          1
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          10.75,
+          0,
+          16,
+          39.5,
+          1.5,
+          38,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            25.125,
+            0.75,
+            27
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 10.75,
+            "z0": 16,
+            "x1": 39.5,
+            "z1": 38,
+            "top": 1.5
+          }
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          10.75,
+          16,
+          39.5,
+          38,
+          1.53,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ],
+        "transform": {
+          "position": [
+            25.125,
+            1.53,
+            27
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "oakT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          23,
+          0,
+          2.5,
+          39.5,
+          1.5,
+          16,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            31.25,
+            0.75,
+            9.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 23,
+            "z0": 2.5,
+            "x1": 39.5,
+            "z1": 16,
+            "top": 1.5
+          }
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          23,
+          2.5,
+          39.5,
+          16,
+          1.53,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ],
+        "transform": {
+          "position": [
+            31.25,
+            1.53,
+            9.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "oakT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          10,
+          23,
+          1.5,
+          16,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            0.75,
+            13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 17.5,
+            "z0": 10,
+            "x1": 23,
+            "z1": 16,
+            "top": 1.5
+          }
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          10,
+          23,
+          16,
+          1.53,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            1.53,
+            13
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "oakT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          4,
+          23,
+          1.5,
+          10,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            0.75,
+            7
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 17.5,
+            "z0": 4,
+            "x1": 23,
+            "z1": 10,
+            "top": 1.5
+          }
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          4,
+          23,
+          10,
+          1.53,
+          {
+            "$texture": "paverT"
+          },
+          6
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            1.53,
+            7
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "paverT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          3.25,
+          23,
+          1.125,
+          4,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            0.5625,
+            3.625
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 17.5,
+            "z0": 3.25,
+            "x1": 23,
+            "z1": 4,
+            "top": 1.125
+          }
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          2.5,
+          23,
+          0.75,
+          3.25,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            0.375,
+            2.875
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 17.5,
+            "z0": 2.5,
+            "x1": 23,
+            "z1": 3.25,
+            "top": 0.75
+          }
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          1.75,
+          23,
+          0.375,
+          2.5,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            20.25,
+            0.1875,
+            2.125
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 17.5,
+            "z0": 1.75,
+            "x1": 23,
+            "z1": 2.5,
+            "top": 0.375
+          }
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          31.5,
+          0,
+          38,
+          34.4,
+          1,
+          39,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            32.95,
+            0.5,
+            38.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 31.5,
+            "z0": 38,
+            "x1": 34.4,
+            "z1": 39,
+            "top": 1
+          }
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          31.5,
+          0,
+          39,
+          34.4,
+          0.5,
+          40,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@stone"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            32.95,
+            0.25,
+            39.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@stone"
+          }
+        }
+      }
+    ],
+    [
+      "surface",
+      {
+        "group": 0,
+        "args": [
+          {
+            "x0": 31.5,
+            "z0": 39,
+            "x1": 34.4,
+            "z1": 40,
+            "top": 0.5
+          }
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          24.25,
+          27.5,
+          28.9,
+          36.25,
+          1.56,
+          {
+            "$texture": "tileT"
+          },
+          4
+        ],
+        "transform": {
+          "position": [
+            26.575,
+            1.56,
+            31.875
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "tileT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 0,
+        "args": [
+          29.4,
+          34.25,
+          38.75,
+          37.25,
+          1.56,
+          {
+            "$texture": "tileT"
+          },
+          4
+        ],
+        "transform": {
+          "position": [
+            34.075,
+            1.56,
+            35.75
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "tileT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          23,
+          2.5,
+          39.5,
+          3.25,
+          1.5,
+          10,
+          [
+            [
+              34.4,
+              37.8,
+              3,
+              8
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          38.75,
+          3.25,
+          39.5,
+          38,
+          1.5,
+          10,
+          [
+            [
+              6,
+              10,
+              3,
+              8
+            ],
+            [
+              14.7,
+              19.9,
+              3,
+              8
+            ],
+            [
+              30.8,
+              33.3,
+              4,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          23,
+          3.25,
+          23.75,
+          10.75,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          10,
+          23,
+          10.75,
+          1.5,
+          10,
+          [
+            [
+              18.25,
+              21.6,
+              0,
+              7.5
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          10.75,
+          18.25,
+          16,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          11.25,
+          16,
+          23.75,
+          16.75,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          11.25,
+          16.75,
+          12,
+          23.5,
+          1.5,
+          10,
+          [
+            [
+              17.5,
+              22,
+              6.2,
+              9.6
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "louvres",
+      {
+        "group": 0,
+        "args": [
+          12.05,
+          17.5,
+          22,
+          7.7,
+          11.1
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          10.75,
+          23.5,
+          23.75,
+          24.25,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          10.75,
+          24.25,
+          11.5,
+          37,
+          1.5,
+          10,
+          [
+            [
+              26,
+              29.3,
+              3,
+              7.5
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          11.5,
+          36.25,
+          28.9,
+          37,
+          1.5,
+          10,
+          [
+            [
+              16.25,
+              20.25,
+              3,
+              7.5
+            ],
+            [
+              25.5,
+              27.4,
+              5.2,
+              7.2
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          23.75,
+          27,
+          24.25,
+          36.25,
+          1.5,
+          10,
+          [
+            [
+              27.5,
+              30,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          24.25,
+          27,
+          28.9,
+          27.5,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          28.9,
+          27,
+          29.4,
+          37.25,
+          1.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          29.4,
+          33.75,
+          38.75,
+          34.25,
+          1.5,
+          10,
+          [
+            [
+              31.75,
+              35,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 0,
+        "args": [
+          28.9,
+          37.25,
+          38.75,
+          38,
+          1.5,
+          10,
+          [
+            [
+              31.5,
+              34.4,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          12,
+          0,
+          4.5,
+          12.75,
+          11.5,
+          5.25,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            12.375,
+            5.75,
+            4.875
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          12,
+          4.5,
+          12.75,
+          5.25,
+          0,
+          11.5
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          17.5,
+          0,
+          4.5,
+          18.25,
+          11.5,
+          5.25,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@wall"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            17.875,
+            5.75,
+            4.875
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@wall"
+          }
+        }
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          17.5,
+          4.5,
+          18.25,
+          5.25,
+          0,
+          11.5
+        ]
+      }
+    ],
+    [
+      "paint",
+      {
+        "group": 0,
+        "args": [
+          23.75,
+          3.25,
+          34.4,
+          3.29,
+          1.5,
+          11
+        ]
+      }
+    ],
+    [
+      "paint",
+      {
+        "group": 0,
+        "args": [
+          18.25,
+          10.75,
+          18.29,
+          16,
+          1.5,
+          11
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 0,
+        "args": [
+          18.32,
+          1.5,
+          10.8,
+          18.47,
+          8.9,
+          14.1,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "@walnut"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            18.395,
+            5.2,
+            12.45
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      }
+    ],
+    [
+      "stairs",
+      {
+        "group": 0,
+        "args": [
+          1.5,
+          true
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          25.8,
+          3.25,
+          34.5,
+          4.4,
+          1.5,
+          3.1
+        ],
+        "furniture": true
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          29.2,
+          17.2,
+          34,
+          19.4,
+          1.5,
+          4
+        ],
+        "furniture": true
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          29.4,
+          27.1,
+          31.2,
+          29.8,
+          1.5,
+          8.1
+        ],
+        "furniture": true
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          11.25,
+          4.5,
+          39.5,
+          16,
+          11.5,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          11.25,
+          16,
+          12.75,
+          16.75,
+          11.5
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          23.75,
+          16,
+          39.5,
+          23.5,
+          11.5,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          12,
+          16,
+          23.75,
+          16.75,
+          11.5
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          22.3,
+          23.5,
+          39.5,
+          38,
+          11.5,
+          {
+            "$texture": "oakT"
+          },
+          8
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          10.75,
+          23.5,
+          22.3,
+          37,
+          11.5,
+          {
+            "$texture": "paverT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          22.9,
+          1.5,
+          39.5,
+          4.5,
+          11.5,
+          {
+            "$texture": "paverT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 1,
+        "args": [
+          39.5,
+          1.5,
+          41.9,
+          7.2,
+          11.5,
+          {
+            "$texture": "paverT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 1,
+        "args": [
+          12.75,
+          10.25,
+          22.75,
+          16.25,
+          11.56,
+          {
+            "$texture": "tileT"
+          },
+          4
+        ],
+        "transform": {
+          "position": [
+            17.75,
+            11.56,
+            13.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "tileT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "plane",
+      {
+        "group": 1,
+        "args": [
+          23,
+          27.4,
+          28.1,
+          36.5,
+          11.56,
+          {
+            "$texture": "tileT"
+          },
+          4
+        ],
+        "transform": {
+          "position": [
+            25.55,
+            11.56,
+            31.95
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "map": {
+              "$texture": "tileT"
+            }
+          }
+        }
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          23.25,
+          4.5,
+          39.5,
+          5.25,
+          11.5,
+          10,
+          [
+            [
+              23.5,
+              25.9,
+              0,
+              7.5
+            ],
+            [
+              33.5,
+              36.6,
+              3,
+              8
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          12,
+          4.5,
+          23.25,
+          5.25,
+          11.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          12,
+          5.25,
+          12.75,
+          24.25,
+          11.5,
+          10,
+          [
+            [
+              12.2,
+              14.2,
+              4.8,
+              7.2
+            ],
+            [
+              17.5,
+              22,
+              6.2,
+              9.6
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "louvres",
+      {
+        "group": 1,
+        "args": [
+          12.8,
+          17.5,
+          22,
+          17.7,
+          21.1
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.75,
+          5.25,
+          23.25,
+          16.25,
+          11.5,
+          10,
+          [
+            [
+              7,
+              10,
+              0,
+              7.5
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          12.75,
+          9.75,
+          22.75,
+          10.25,
+          11.5,
+          10,
+          [
+            [
+              16.5,
+              19,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          18.75,
+          10.25,
+          19,
+          12.2,
+          11.5,
+          7
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          12.75,
+          16.25,
+          23.25,
+          16.75,
+          11.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          23.25,
+          16.6,
+          38.75,
+          17,
+          11.5,
+          10,
+          [
+            [
+              25,
+              27.5,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          38.75,
+          5.25,
+          39.5,
+          38,
+          11.5,
+          10,
+          [
+            [
+              9,
+              12.5,
+              1.8,
+              8
+            ],
+            [
+              18.25,
+              22,
+              3,
+              8
+            ],
+            [
+              27.2,
+              31.75,
+              3,
+              8
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          12.75,
+          23.5,
+          38.75,
+          24,
+          11.5,
+          10,
+          [
+            [
+              25,
+              27.5,
+              0,
+              7
+            ],
+            [
+              28.6,
+              31.4,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          28.1,
+          24,
+          28.5,
+          37.25,
+          11.5,
+          10,
+          [
+            [
+              28,
+              30.2,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.3,
+          27,
+          28.1,
+          27.4,
+          11.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.3,
+          27.4,
+          23,
+          36.5,
+          11.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.3,
+          36.5,
+          28.1,
+          37.25,
+          11.5,
+          10,
+          [
+            [
+              24.4,
+              26.4,
+              5.2,
+              7.2
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          28.1,
+          37.25,
+          39.5,
+          38,
+          11.5,
+          10
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          10.75,
+          24.25,
+          11.25,
+          37,
+          11.5,
+          3.2,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          11.25,
+          36.5,
+          22.3,
+          37,
+          11.5,
+          3.2,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.9,
+          1.5,
+          41.9,
+          1.85,
+          11.5,
+          3.4,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          41.55,
+          1.85,
+          41.9,
+          7.2,
+          11.5,
+          3.4,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          39.5,
+          6.85,
+          41.55,
+          7.2,
+          11.5,
+          3.4,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 1,
+        "args": [
+          22.9,
+          1.85,
+          23.25,
+          4.5,
+          11.5,
+          3.4,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "paint",
+      {
+        "group": 1,
+        "args": [
+          27.5,
+          16.56,
+          38.75,
+          16.6,
+          11.5,
+          21
+        ]
+      }
+    ],
+    [
+      "stairs",
+      {
+        "group": 1,
+        "args": [
+          11.5,
+          false
+        ]
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          12.75,
+          15.4,
+          16.25,
+          16.25,
+          11.5,
+          14.5
+        ],
+        "furniture": true
+      }
+    ],
+    [
+      "solid",
+      {
+        "group": null,
+        "args": [
+          19,
+          10.25,
+          22.75,
+          16.25,
+          11.5,
+          13.4
+        ],
+        "furniture": true
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 1,
+        "args": [
+          12,
+          25.5,
+          11.5,
+          1
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 1,
+        "args": [
+          12,
+          35.6,
+          11.5,
+          1.1
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 1,
+        "args": [
+          21.4,
+          35.6,
+          11.5,
+          0.9
+        ]
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 1,
+        "args": [
+          16,
+          12.9,
+          28.7,
+          17.6,
+          13.1,
+          30.3,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#c9a27a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            16.8,
+            13,
+            29.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#c9a27a"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 1,
+        "args": [
+          16,
+          11.5,
+          28.7,
+          16.2,
+          12.9,
+          30.3,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#3a3a3a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            16.1,
+            12.2,
+            29.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#3a3a3a"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 1,
+        "args": [
+          16,
+          12.9,
+          31.7,
+          17.6,
+          13.1,
+          33.3,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#c9a27a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            16.8,
+            13,
+            32.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#c9a27a"
+          }
+        }
+      }
+    ],
+    [
+      "box",
+      {
+        "group": 1,
+        "args": [
+          16,
+          11.5,
+          31.7,
+          16.2,
+          12.9,
+          33.3,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#3a3a3a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            16.1,
+            12.2,
+            32.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#3a3a3a"
+          }
+        }
+      }
+    ],
+    [
+      "cyl",
+      {
+        "group": 1,
+        "args": [
+          18.6,
+          12.75,
+          31,
+          0.9,
+          0.1,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#c9a27a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            18.6,
+            12.75,
+            31
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#c9a27a"
+          }
+        }
+      }
+    ],
+    [
+      "cyl",
+      {
+        "group": 1,
+        "args": [
+          18.6,
+          12.1,
+          31,
+          0.1,
+          1.2,
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#3a3a3a"
+            }
+          }
+        ],
+        "transform": {
+          "position": [
+            18.6,
+            12.1,
+            31
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "material": {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#3a3a3a"
+          }
+        }
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 1,
+        "args": [
+          40.8,
+          6.2,
+          11.5,
+          0.7
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 2,
+        "args": [
+          12,
+          4.5,
+          39.5,
+          16,
+          21.5,
+          {
+            "$texture": "roofT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 2,
+        "args": [
+          23.75,
+          16,
+          39.5,
+          23.5,
+          21.5,
+          {
+            "$texture": "roofT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 2,
+        "args": [
+          22.3,
+          23.5,
+          39.5,
+          38,
+          21.5,
+          {
+            "$texture": "roofT"
+          },
+          6
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          12,
+          4.5,
+          39.5,
+          5,
+          21.5,
+          3.5,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          39,
+          5,
+          39.5,
+          38,
+          21.5,
+          3.5,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          22.3,
+          37.5,
+          39,
+          38,
+          21.5,
+          3.5,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          12,
+          5,
+          12.5,
+          16,
+          21.5,
+          3.5,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          22.3,
+          24.25,
+          22.8,
+          37.5,
+          21.5,
+          3.5,
+          [],
+          {
+            "$material": {
+              "type": "MeshLambertMaterial",
+              "color": "#e7dfd2"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          12,
+          16,
+          28.25,
+          16.75,
+          21.5,
+          9
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          12,
+          23.5,
+          28.25,
+          24.25,
+          21.5,
+          9
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          12,
+          16.75,
+          12.75,
+          23.5,
+          21.5,
+          9,
+          [
+            [
+              17.5,
+              21,
+              3.5,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "wall",
+      {
+        "group": 2,
+        "args": [
+          27.5,
+          16.75,
+          28.25,
+          23.5,
+          21.5,
+          9,
+          [
+            [
+              17,
+              20,
+              0,
+              7
+            ]
+          ]
+        ]
+      }
+    ],
+    [
+      "slab",
+      {
+        "group": 2,
+        "args": [
+          11.8,
+          15.8,
+          28.5,
+          24.5,
+          31
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 2,
+        "args": [
+          37.8,
+          6.4,
+          21.5,
+          1
+        ]
+      }
+    ],
+    [
+      "plant",
+      {
+        "group": 2,
+        "args": [
+          37.8,
+          36.4,
+          21.5,
+          1
+        ]
+      }
+    ],
+    [
+      "pendant",
+      {
+        "group": 2,
+        "args": [
+          18,
+          20,
+          30.5
+        ]
+      }
+    ]
+  ],
+  "furniture": [
+    {
+      "id": "f001",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        25.8,
+        1.5,
+        3.25,
+        34.5,
+        3.1,
+        4.4,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          30.15,
+          2.3,
+          3.825
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 75
+    },
+    {
+      "id": "f002",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        27,
+        1.8,
+        4.41,
+        28.9,
+        2.9,
+        4.44,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#5a3d2a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          27.95,
+          2.35,
+          4.425000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#5a3d2a"
+        }
+      },
+      "order": 75
+    },
+    {
+      "id": "f003",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.2,
+        1.8,
+        4.41,
+        31.099999999999998,
+        2.9,
+        4.44,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#5a3d2a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          30.15,
+          2.35,
+          4.425000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#5a3d2a"
+        }
+      },
+      "order": 75
+    },
+    {
+      "id": "f004",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        31.4,
+        1.8,
+        4.41,
+        33.3,
+        2.9,
+        4.44,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#5a3d2a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          32.349999999999994,
+          2.35,
+          4.425000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#5a3d2a"
+        }
+      },
+      "order": 75
+    },
+    {
+      "id": "f005",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        33.6,
+        1.8,
+        4.41,
+        35.5,
+        2.9,
+        4.44,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#5a3d2a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          34.55,
+          2.35,
+          4.425000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#5a3d2a"
+        }
+      },
+      "order": 75
+    },
+    {
+      "id": "f006",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        27.6,
+        5.2,
+        3.3,
+        32.7,
+        8.1,
+        3.45,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#111111"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          30.150000000000002,
+          6.65,
+          3.375
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#111111"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f007",
+      "fn": "plane",
+      "group": 0,
+      "args": [
+        26.8,
+        6,
+        35.6,
+        14.6,
+        1.58,
+        {
+          "$texture": "rugT"
+        },
+        0
+      ],
+      "transform": {
+        "position": [
+          31.200000000000003,
+          1.58,
+          10.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "map": {
+            "$texture": "rugT"
+          }
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f008",
+      "fn": "sofa",
+      "group": 0,
+      "args": [
+        31.25,
+        12.6,
+        3.141592653589793,
+        7.6,
+        2.8,
+        1.5
+      ],
+      "order": 76
+    },
+    {
+      "id": "f009",
+      "fn": "sofa",
+      "group": 0,
+      "args": [
+        37.25,
+        7.7,
+        -1.5707963267948966,
+        5.8,
+        2.6,
+        1.5
+      ],
+      "order": 76
+    },
+    {
+      "id": "f010",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        31.3,
+        2.65,
+        8.6,
+        1.6,
+        0.15,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        },
+        1.6,
+        32
+      ],
+      "transform": {
+        "position": [
+          31.3,
+          2.65,
+          8.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f011",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        31.3,
+        2.05,
+        8.6,
+        0.25,
+        1.1,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          31.3,
+          2.05,
+          8.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f012",
+      "fn": "rod",
+      "group": 0,
+      "args": [
+        {
+          "$vector": [
+            35.9,
+            1.5,
+            13.9
+          ]
+        },
+        {
+          "$vector": [
+            35.9,
+            6.5,
+            13.9
+          ]
+        },
+        0.05,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#2b2b2b"
+          }
+        }
+      ],
+      "order": 76
+    },
+    {
+      "id": "f013",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        35.9,
+        6.9,
+        13.9,
+        0.55,
+        1,
+        {
+          "$material": {
+            "type": "MeshBasicMaterial",
+            "color": "#fff4e2"
+          }
+        },
+        0.7
+      ],
+      "transform": {
+        "position": [
+          35.9,
+          6.9,
+          13.9
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshBasicMaterial",
+          "color": "#fff4e2"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f014",
+      "fn": "plant",
+      "group": 0,
+      "args": [
+        24.7,
+        4.4,
+        1.5,
+        1
+      ],
+      "order": 76
+    },
+    {
+      "id": "f015",
+      "fn": "plant",
+      "group": 0,
+      "args": [
+        38,
+        15,
+        1.5,
+        0.9
+      ],
+      "order": 76
+    },
+    {
+      "id": "f016",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.2,
+        3.85,
+        17.2,
+        34,
+        4.05,
+        19.4,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          31.6,
+          3.95,
+          18.299999999999997
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f017",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.48,
+        1.5,
+        17.48,
+        29.720000000000002,
+        3.85,
+        17.720000000000002,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          29.6,
+          2.675,
+          17.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f018",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        33.480000000000004,
+        1.5,
+        17.48,
+        33.72,
+        3.85,
+        17.720000000000002,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          33.6,
+          2.675,
+          17.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f019",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.48,
+        1.5,
+        18.88,
+        29.720000000000002,
+        3.85,
+        19.12,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          29.6,
+          2.675,
+          19
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f020",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        33.480000000000004,
+        1.5,
+        18.88,
+        33.72,
+        3.85,
+        19.12,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          33.6,
+          2.675,
+          19
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 76
+    },
+    {
+      "id": "f021",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        30,
+        16.4,
+        0,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f022",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        30,
+        20.2,
+        3.141592653589793,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f023",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        31.6,
+        16.4,
+        0,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f024",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        31.6,
+        20.2,
+        3.141592653589793,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f025",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        33.2,
+        16.4,
+        0,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f026",
+      "fn": "chair",
+      "group": 0,
+      "args": [
+        33.2,
+        20.2,
+        3.141592653589793,
+        1.5
+      ],
+      "order": 77
+    },
+    {
+      "id": "f027",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.45,
+        1.5,
+        27.1,
+        31.2,
+        8.1,
+        29.8,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@steel"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          30.325,
+          4.8,
+          28.450000000000003
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@steel"
+        }
+      },
+      "order": 77
+    },
+    {
+      "id": "f028",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        31.2,
+        5.1,
+        27.3,
+        31.24,
+        7.3,
+        27.45,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#888888"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          31.22,
+          6.199999999999999,
+          27.375
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#888888"
+        }
+      },
+      "order": 77
+    },
+    {
+      "id": "f029",
+      "fn": "counter",
+      "group": 0,
+      "args": [
+        29.4,
+        29.8,
+        31.2,
+        33.75,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f030",
+      "fn": "counter",
+      "group": 0,
+      "args": [
+        37,
+        24.7,
+        38.75,
+        33.75,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f031",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        37.2,
+        4.359999999999999,
+        26.2,
+        38.5,
+        4.4,
+        28.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#1a1a1a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.85,
+          4.38,
+          27.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#1a1a1a"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f032",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        37.6,
+        6.9,
+        26,
+        38.75,
+        8.5,
+        28.8,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#9a9a9a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.175,
+          7.7,
+          27.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#9a9a9a"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f033",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        37.3,
+        4.1,
+        31.1,
+        38.4,
+        4.37,
+        32.9,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#9ea3a6"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.849999999999994,
+          4.234999999999999,
+          32
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#9ea3a6"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f034",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        38.1,
+        6.5,
+        24.7,
+        38.75,
+        9.3,
+        26,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.425,
+          7.9,
+          25.35
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f035",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        38.1,
+        6.5,
+        28.8,
+        38.75,
+        9.3,
+        30.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.425,
+          7.9,
+          29.700000000000003
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f036",
+      "fn": "counter",
+      "group": 0,
+      "args": [
+        35.75,
+        22.25,
+        38.75,
+        23.75,
+        1.5,
+        3
+      ],
+      "order": 78
+    },
+    {
+      "id": "f037",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        36.5,
+        2.8,
+        21.5,
+        0.1,
+        2.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#2b2b2b"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.5,
+          2.8,
+          21.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#2b2b2b"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f038",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        36.5,
+        4.15,
+        21.5,
+        0.55,
+        0.15,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#c9a27a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.5,
+          4.15,
+          21.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#c9a27a"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f039",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        37.9,
+        2.8,
+        21.5,
+        0.1,
+        2.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#2b2b2b"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.9,
+          2.8,
+          21.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#2b2b2b"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f040",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        37.9,
+        4.15,
+        21.5,
+        0.55,
+        0.15,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#c9a27a"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.9,
+          4.15,
+          21.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#c9a27a"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f041",
+      "fn": "pendant",
+      "group": 0,
+      "args": [
+        37.2,
+        23,
+        11
+      ],
+      "order": 78
+    },
+    {
+      "id": "f042",
+      "fn": "counter",
+      "group": 0,
+      "args": [
+        29.5,
+        34.4,
+        32.25,
+        37.2,
+        1.5,
+        2.9
+      ],
+      "order": 78
+    },
+    {
+      "id": "f043",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        29.8,
+        2.1,
+        34.38,
+        31.9,
+        3.9,
+        34.4,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#eeeeee"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          30.85,
+          3,
+          34.39
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#eeeeee"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f044",
+      "fn": "counter",
+      "group": 0,
+      "args": [
+        37,
+        34.4,
+        38.75,
+        36.4,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f045",
+      "fn": "vanity",
+      "group": 0,
+      "args": [
+        26.6,
+        27.55,
+        28.85,
+        29.3,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f046",
+      "fn": "mirror",
+      "group": 0,
+      "args": [
+        28.85,
+        27.7,
+        28.9,
+        29.2,
+        5.1,
+        7.7
+      ],
+      "order": 78
+    },
+    {
+      "id": "f047",
+      "fn": "wc",
+      "group": 0,
+      "args": [
+        28.1,
+        31,
+        -1.5707963267948966,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f048",
+      "fn": "box",
+      "group": 0,
+      "args": [
+        24.25,
+        1.5,
+        33.45,
+        26.5,
+        8.5,
+        33.55,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#cfe3ee",
+            "transparent": true,
+            "opacity": 0.28,
+            "depthWrite": false
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          25.375,
+          5,
+          33.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#cfe3ee",
+          "transparent": true,
+          "opacity": 0.28,
+          "depthWrite": false
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f049",
+      "fn": "cyl",
+      "group": 0,
+      "args": [
+        28.3,
+        8.3,
+        35.3,
+        0.35,
+        0.08,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#aaaaaa"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          28.3,
+          8.3,
+          35.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#aaaaaa"
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f050",
+      "fn": "wardrobe",
+      "group": 0,
+      "args": [
+        11.5,
+        24.25,
+        20.25,
+        26,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f051",
+      "fn": "slats",
+      "group": 0,
+      "args": [
+        "z",
+        11.5,
+        1,
+        27.6,
+        34.6,
+        1.5,
+        11
+      ],
+      "order": 78
+    },
+    {
+      "id": "f052",
+      "fn": "bed",
+      "group": 0,
+      "args": [
+        11.7,
+        31.1,
+        1.5707963267948966,
+        5.25,
+        6.4,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f053",
+      "fn": "nightstand",
+      "group": 0,
+      "args": [
+        12.6,
+        27.4,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f054",
+      "fn": "nightstand",
+      "group": 0,
+      "args": [
+        12.6,
+        34.8,
+        1.5
+      ],
+      "order": 78
+    },
+    {
+      "id": "f055",
+      "fn": "plane",
+      "group": 0,
+      "args": [
+        15,
+        27.8,
+        21.5,
+        34.4,
+        1.58,
+        {
+          "$texture": "rugT"
+        },
+        0
+      ],
+      "transform": {
+        "position": [
+          18.25,
+          1.58,
+          31.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "map": {
+            "$texture": "rugT"
+          }
+        }
+      },
+      "order": 78
+    },
+    {
+      "id": "f056",
+      "fn": "bed",
+      "group": 1,
+      "args": [
+        32.1,
+        16.5,
+        3.141592653589793,
+        5.25,
+        6.3,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f057",
+      "fn": "slats",
+      "group": 1,
+      "args": [
+        "x",
+        16.56,
+        -1,
+        29,
+        35.2,
+        11.5,
+        21
+      ],
+      "order": 112
+    },
+    {
+      "id": "f058",
+      "fn": "nightstand",
+      "group": 1,
+      "args": [
+        28.2,
+        15.7,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f059",
+      "fn": "nightstand",
+      "group": 1,
+      "args": [
+        36,
+        15.7,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f060",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        37,
+        5.25,
+        38.75,
+        9,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f061",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        37,
+        12.5,
+        38.75,
+        16.6,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f062",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.7,
+        11.5,
+        9.1,
+        38.75,
+        13,
+        12.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#e6dbcb"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.725,
+          12.25,
+          10.85
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#e6dbcb"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f063",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.75,
+        13,
+        9.15,
+        38.7,
+        13.6,
+        12.55,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@terra"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.725,
+          13.3,
+          10.850000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@terra"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f064",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        38.2,
+        13.6,
+        9.4,
+        38.6,
+        14.7,
+        10.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#f3ece0"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.400000000000006,
+          14.149999999999999,
+          10
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#f3ece0"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f065",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        38.2,
+        13.6,
+        11.1,
+        38.6,
+        14.5,
+        12.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#d8c8ae"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.400000000000006,
+          14.05,
+          11.649999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#d8c8ae"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f066",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        38.3,
+        12,
+        8,
+        38.65,
+        20.5,
+        9.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#f1eadf"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.474999999999994,
+          16.25,
+          8.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#f1eadf"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f067",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        38.3,
+        12,
+        12.5,
+        38.65,
+        20.5,
+        13.7,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#f1eadf"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          38.474999999999994,
+          16.25,
+          13.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#f1eadf"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f068",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        32.3,
+        12,
+        5.3,
+        33.5,
+        20.5,
+        5.62,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#f1eadf"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          32.9,
+          16.25,
+          5.46
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#f1eadf"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f069",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.6,
+        12,
+        5.3,
+        37.800000000000004,
+        20.5,
+        5.62,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#f1eadf"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          37.2,
+          16.25,
+          5.46
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#f1eadf"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f070",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.62,
+        15,
+        6.944999999999999,
+        36.7,
+        16.5,
+        7.005,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#8a7a66"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.66,
+          15.75,
+          6.975
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#8a7a66"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f071",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.62,
+        15,
+        7.345,
+        36.7,
+        16.5,
+        7.405,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#8a7a66"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.66,
+          15.75,
+          7.375
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#8a7a66"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f072",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.62,
+        15,
+        14.370000000000003,
+        36.7,
+        16.5,
+        14.430000000000001,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#8a7a66"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.66,
+          15.75,
+          14.400000000000002
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#8a7a66"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f073",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        36.62,
+        15,
+        14.770000000000001,
+        36.7,
+        16.5,
+        14.83,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#8a7a66"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          36.66,
+          15.75,
+          14.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#8a7a66"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f074",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        25,
+        11.5,
+        14.15,
+        25.15,
+        18.5,
+        16.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          25.075,
+          15,
+          15.375
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f075",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        23.4,
+        11.5,
+        2.2,
+        23.55,
+        18.9,
+        4.5,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          23.475,
+          15.2,
+          3.35
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f076",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        23.42,
+        12.5,
+        2.5,
+        23.53,
+        18.1,
+        4.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#cfe3ee",
+            "transparent": true,
+            "opacity": 0.28,
+            "depthWrite": false
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          23.475,
+          15.3,
+          3.35
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#cfe3ee",
+          "transparent": true,
+          "opacity": 0.28,
+          "depthWrite": false
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f077",
+      "fn": "plant",
+      "group": 1,
+      "args": [
+        27,
+        3.4,
+        11.5,
+        0.55
+      ],
+      "order": 112
+    },
+    {
+      "id": "f078",
+      "fn": "plant",
+      "group": 1,
+      "args": [
+        31,
+        3.4,
+        11.5,
+        0.55
+      ],
+      "order": 112
+    },
+    {
+      "id": "f079",
+      "fn": "plant",
+      "group": 1,
+      "args": [
+        35,
+        3.4,
+        11.5,
+        0.55
+      ],
+      "order": 112
+    },
+    {
+      "id": "f080",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        22.9,
+        14.9,
+        1.4,
+        41.9,
+        15.05,
+        1.95,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          32.4,
+          14.975000000000001,
+          1.6749999999999998
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f081",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        41.45,
+        14.9,
+        1.4,
+        42,
+        15.05,
+        7.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          41.725,
+          14.975000000000001,
+          4.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f082",
+      "fn": "chair",
+      "group": 1,
+      "args": [
+        40.7,
+        5.3,
+        -1.5707963267948966,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f083",
+      "fn": "plant",
+      "group": 1,
+      "args": [
+        24.8,
+        15.3,
+        11.5,
+        0.8
+      ],
+      "order": 112
+    },
+    {
+      "id": "f084",
+      "fn": "plane",
+      "group": 1,
+      "args": [
+        28.4,
+        8.6,
+        36,
+        15.2,
+        11.58,
+        {
+          "$texture": "rug2T"
+        },
+        0
+      ],
+      "transform": {
+        "position": [
+          32.2,
+          11.58,
+          11.899999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "map": {
+            "$texture": "rug2T"
+          }
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f085",
+      "fn": "pendant",
+      "group": 1,
+      "args": [
+        31.5,
+        11,
+        21
+      ],
+      "order": 112
+    },
+    {
+      "id": "f086",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        15,
+        5.25,
+        22.75,
+        6.75,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f087",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        12.75,
+        5.25,
+        15,
+        9.75,
+        11.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f088",
+      "fn": "mirror",
+      "group": 1,
+      "args": [
+        19.6,
+        9.6,
+        22.2,
+        9.66,
+        12.1,
+        18.5
+      ],
+      "order": 112
+    },
+    {
+      "id": "f089",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        19.45,
+        12,
+        9.66,
+        22.35,
+        18.65,
+        9.75,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.9,
+          15.325,
+          9.705
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f090",
+      "fn": "cyl",
+      "group": 1,
+      "args": [
+        20.9,
+        12.2,
+        8.4,
+        0.7,
+        1.4,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#d6c7b0"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.9,
+          12.2,
+          8.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#d6c7b0"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f091",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        14.7,
+        15.1,
+        6.7,
+        15,
+        15.25,
+        9.7,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#b8a890"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          14.85,
+          15.175,
+          8.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#b8a890"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f092",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        12.75,
+        11.5,
+        15.4,
+        16.25,
+        14.5,
+        16.25,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#efeae2"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          14.5,
+          13,
+          15.825
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#efeae2"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f093",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        12.7,
+        14.5,
+        15.35,
+        16.25,
+        14.65,
+        16.25,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@quartz"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          14.475,
+          14.575,
+          15.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@quartz"
+        }
+      },
+      "order": 112
+    },
+    {
+      "id": "f094",
+      "fn": "wc",
+      "group": 1,
+      "args": [
+        14.5,
+        14.4,
+        3.141592653589793,
+        11.5
+      ],
+      "order": 113
+    },
+    {
+      "id": "f095",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        14.2,
+        14.8,
+        16.2,
+        14.8,
+        15.1,
+        16.25,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#dddddd"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          14.5,
+          14.95,
+          16.225
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#dddddd"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f096",
+      "fn": "vanity",
+      "group": 1,
+      "args": [
+        16.25,
+        14.2,
+        19.25,
+        16.25,
+        11.5
+      ],
+      "order": 113
+    },
+    {
+      "id": "f097",
+      "fn": "mirror",
+      "group": 1,
+      "args": [
+        16.5,
+        16.2,
+        19,
+        16.25,
+        15.1,
+        18.1
+      ],
+      "order": 113
+    },
+    {
+      "id": "f098",
+      "fn": "cyl",
+      "group": 1,
+      "args": [
+        17.75,
+        14.75,
+        15.95,
+        0.06,
+        0.5,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#bbbbbb"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          17.75,
+          14.75,
+          15.95
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#bbbbbb"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f099",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        18.55,
+        11.5,
+        10.3,
+        18.72,
+        18.5,
+        12.15,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "@walnut"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          18.634999999999998,
+          15,
+          11.225000000000001
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "@walnut"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f100",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        19,
+        11.5,
+        10.25,
+        22.75,
+        13.4,
+        16.25,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#efeae2"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.875,
+          12.45,
+          13.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#efeae2"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f101",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        19.6,
+        13.4,
+        10.5,
+        22.3,
+        13.55,
+        15.85,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#ffffff"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.950000000000003,
+          13.475000000000001,
+          13.175
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#ffffff"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f102",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        19.85,
+        13.45,
+        10.75,
+        22.05,
+        13.57,
+        15.6,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#d3e2e7"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.950000000000003,
+          13.51,
+          13.175
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#d3e2e7"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f103",
+      "fn": "cyl",
+      "group": 1,
+      "args": [
+        20.95,
+        13.58,
+        14.95,
+        0.12,
+        0.02,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#999999"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.95,
+          13.58,
+          14.95
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#999999"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f104",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        20.8,
+        13.55,
+        15.85,
+        21.1,
+        14.1,
+        16.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#bbbbbb"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.950000000000003,
+          13.825,
+          16.025
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#bbbbbb"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f105",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        20.8,
+        13.95,
+        15.6,
+        21.1,
+        14.1,
+        16.2,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#bbbbbb"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.950000000000003,
+          14.024999999999999,
+          15.899999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#bbbbbb"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f106",
+      "fn": "cyl",
+      "group": 1,
+      "args": [
+        20.95,
+        18.5,
+        15.8,
+        0.4,
+        0.06,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#aaaaaa"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          20.95,
+          18.5,
+          15.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#aaaaaa"
+        }
+      },
+      "order": 113
+    },
+    {
+      "id": "f107",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        37,
+        17,
+        38.75,
+        23.5,
+        11.5,
+        8,
+        14471100
+      ],
+      "order": 114
+    },
+    {
+      "id": "f108",
+      "fn": "wardrobe",
+      "group": 1,
+      "args": [
+        31.4,
+        24,
+        38.75,
+        25.75,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f109",
+      "fn": "bed",
+      "group": 1,
+      "args": [
+        34.1,
+        37.15,
+        3.141592653589793,
+        5.25,
+        6.2,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f110",
+      "fn": "slats",
+      "group": 1,
+      "args": [
+        "x",
+        37.25,
+        -1,
+        30.7,
+        37.5,
+        11.5,
+        21
+      ],
+      "order": 114
+    },
+    {
+      "id": "f111",
+      "fn": "nightstand",
+      "group": 1,
+      "args": [
+        30.3,
+        36.3,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f112",
+      "fn": "nightstand",
+      "group": 1,
+      "args": [
+        37.9,
+        36.3,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f113",
+      "fn": "plane",
+      "group": 1,
+      "args": [
+        30.8,
+        29.6,
+        37.4,
+        35.4,
+        11.58,
+        {
+          "$texture": "rugT"
+        },
+        0
+      ],
+      "transform": {
+        "position": [
+          34.1,
+          11.58,
+          32.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "map": {
+            "$texture": "rugT"
+          }
+        }
+      },
+      "order": 114
+    },
+    {
+      "id": "f114",
+      "fn": "pendant",
+      "group": 1,
+      "args": [
+        34,
+        31,
+        21
+      ],
+      "order": 114
+    },
+    {
+      "id": "f115",
+      "fn": "vanity",
+      "group": 1,
+      "args": [
+        23,
+        27.6,
+        24.8,
+        29.6,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f116",
+      "fn": "mirror",
+      "group": 1,
+      "args": [
+        23,
+        27.7,
+        23.04,
+        29.5,
+        15.1,
+        17.7
+      ],
+      "order": 114
+    },
+    {
+      "id": "f117",
+      "fn": "wc",
+      "group": 1,
+      "args": [
+        23.8,
+        31.8,
+        1.5707963267948966,
+        11.5
+      ],
+      "order": 114
+    },
+    {
+      "id": "f118",
+      "fn": "box",
+      "group": 1,
+      "args": [
+        23,
+        11.5,
+        33.75,
+        25.5,
+        18.5,
+        33.85,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#cfe3ee",
+            "transparent": true,
+            "opacity": 0.28,
+            "depthWrite": false
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          24.25,
+          15,
+          33.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#cfe3ee",
+          "transparent": true,
+          "opacity": 0.28,
+          "depthWrite": false
+        }
+      },
+      "order": 114
+    },
+    {
+      "id": "f119",
+      "fn": "cyl",
+      "group": 1,
+      "args": [
+        23.4,
+        18.3,
+        35.4,
+        0.35,
+        0.08,
+        {
+          "$material": {
+            "type": "MeshLambertMaterial",
+            "color": "#aaaaaa"
+          }
+        }
+      ],
+      "transform": {
+        "position": [
+          23.4,
+          18.3,
+          35.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "material": {
+        "$material": {
+          "type": "MeshLambertMaterial",
+          "color": "#aaaaaa"
+        }
+      },
+      "order": 114
+    }
+  ],
+  "rooms": [
+    {
+      "level": 0,
+      "name": "Car parking",
+      "size": "16'-3\" deep",
+      "rect": [
+        2,
+        2.5,
+        17.5,
+        16.5
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Entrance steps",
+      "size": "5'-6\" wide",
+      "rect": [
+        17.5,
+        1.75,
+        23,
+        10
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Foyer",
+      "size": "5'-6\" × 5'-6\"",
+      "rect": [
+        18.25,
+        10.75,
+        23.75,
+        16
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Living & dining",
+      "size": "15'-0\" × 19'-0\"",
+      "rect": [
+        23.75,
+        3.25,
+        38.75,
+        22.25
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Staircase",
+      "size": "3'-6\" wide flights",
+      "rect": [
+        12,
+        16.75,
+        23.75,
+        23.5
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Kitchen",
+      "size": "9'-6\" × 11'-6\"",
+      "rect": [
+        29.4,
+        22.25,
+        38.75,
+        33.75
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Passage",
+      "size": "to bedroom and kitchen",
+      "rect": [
+        23.75,
+        22.25,
+        29.4,
+        27
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Bedroom",
+      "size": "12'-0\" × 12'-0\"",
+      "rect": [
+        11.5,
+        24.25,
+        23.75,
+        36.25
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Toilet",
+      "size": "5'-0\" × 8'-8\"",
+      "rect": [
+        24.25,
+        27.5,
+        28.9,
+        36.25
+      ]
+    },
+    {
+      "level": 0,
+      "name": "Utility",
+      "size": "10'-3\" × 3'-3\"",
+      "rect": [
+        29.4,
+        34.25,
+        38.75,
+        37.25
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Balcony",
+      "size": "20'-0\" × 3'-0\"",
+      "rect": [
+        22.9,
+        1.5,
+        41.9,
+        4.5
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Balcony",
+      "size": "20'-0\" × 3'-0\"",
+      "rect": [
+        39.5,
+        4.5,
+        41.9,
+        7.2
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Bedroom",
+      "size": "15'-6\" × 11'-4½\"",
+      "rect": [
+        23.25,
+        5.25,
+        38.75,
+        16.6
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Dresser",
+      "size": "10'-0\" × 4'-6\"",
+      "rect": [
+        12.75,
+        5.25,
+        22.75,
+        9.75
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Toilet",
+      "size": "10'-0\" × 6'-0\"",
+      "rect": [
+        12.75,
+        10.25,
+        22.75,
+        16.25
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Staircase",
+      "size": "3'-6\" wide flights",
+      "rect": [
+        12.75,
+        16.75,
+        23.75,
+        23.5
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Upper hall",
+      "size": "with store (S/T)",
+      "rect": [
+        23.75,
+        17,
+        38.75,
+        23.5
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Terrace lobby",
+      "size": "to open terrace",
+      "rect": [
+        22.3,
+        24,
+        28.1,
+        27
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Bedroom",
+      "size": "10'-3\" × 13'-4½\"",
+      "rect": [
+        28.5,
+        24,
+        38.75,
+        37.25
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Toilet",
+      "size": "5'-0\" × 8'-3\"",
+      "rect": [
+        23,
+        27.4,
+        28.1,
+        36.5
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Open terrace",
+      "size": "11'-7\" × 13'-2\"",
+      "rect": [
+        10.75,
+        24.25,
+        22.3,
+        37
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Stair room",
+      "size": "headroom",
+      "rect": [
+        12.75,
+        16.75,
+        27.5,
+        23.5
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Roof terrace",
+      "size": "open terrace",
+      "rect": [
+        12,
+        4.5,
+        39.5,
+        38
+      ]
+    }
+  ],
+  "viewpoints": [
+    {
+      "name": "Front door",
+      "x": 20.25,
+      "z": 0.5,
+      "y": 0,
+      "yaw": 3.141592653589793
+    },
+    {
+      "name": "Living & dining",
+      "x": 25,
+      "z": 21,
+      "y": 1.5,
+      "yaw": -0.7853981633974483
+    },
+    {
+      "name": "Kitchen",
+      "x": 33.5,
+      "z": 27.5,
+      "y": 1.5,
+      "yaw": 3.141592653589793
+    },
+    {
+      "name": "Ground floor bedroom",
+      "x": 20.5,
+      "z": 30.5,
+      "y": 1.5,
+      "yaw": 1.5707963267948966
+    },
+    {
+      "name": "Staircase",
+      "x": 25.5,
+      "z": 21.8,
+      "y": 1.5,
+      "yaw": 1.5707963267948966
+    },
+    {
+      "name": "Front bedroom bathroom",
+      "x": 17.6,
+      "z": 12.4,
+      "y": 11.5,
+      "yaw": 3.541592653589793
+    },
+    {
+      "name": "Front bedroom balcony",
+      "x": 25,
+      "z": 3.2,
+      "y": 11.5,
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "First floor front bedroom",
+      "x": 27,
+      "z": 10.5,
+      "y": 11.5,
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "First floor back bedroom",
+      "x": 31,
+      "z": 28.5,
+      "y": 11.5,
+      "yaw": 3.641592653589793
+    },
+    {
+      "name": "Open terrace",
+      "x": 16.5,
+      "z": 30,
+      "y": 11.5,
+      "yaw": 3.141592653589793
+    },
+    {
+      "name": "Roof terrace",
+      "x": 32,
+      "z": 10,
+      "y": 21.5,
+      "yaw": 3.141592653589793
+    }
+  ],
+  "lights": [
+    {
+      "x": 31,
+      "y": 8,
+      "z": 12,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 33,
+      "y": 8,
+      "z": 26,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 17,
+      "y": 8,
+      "z": 30,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 31,
+      "y": 18,
+      "z": 11,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 33,
+      "y": 18,
+      "z": 30,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 30,
+      "y": 18,
+      "z": 20,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    },
+    {
+      "x": 18,
+      "y": 6.5,
+      "z": 20,
+      "color": "#ffe7c8",
+      "intensity": 16,
+      "distance": 30,
+      "decay": 2
+    }
+  ],
+  "electrical": {
+    "points": [],
+    "links": []
+  }
+}
