@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "port": 4173,
+  "start": "DATABASE_URL='postgresql://root@localhost/house_app_preview?host=/var/run/postgresql' npm start",
+  "build": [{ "name": "Check app, editor and smoke modules", "run": "npm run check" }],
+  "install": [
+    {
+      "name": "Node dependencies",
+      "check": "npm ls --depth=0 --include=dev",
+      "run": "npm ci --include=dev --ignore-scripts"
+    }
+  ],
+  "services": [
+    {
+      "name": "Sandbox PostgreSQL (Unix socket only)",
+      "check": "psql 'postgresql://root@localhost/house_app_preview?host=/var/run/postgresql' -Atqc 'SELECT 1'",
+      "install": "command -v psql >/dev/null || (apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y postgresql)",
+      "start": "pg_conftool 14 main set listen_addresses '' && (pg_ctlcluster 14 main status || pg_ctlcluster 14 main start) && runuser -u postgres -- node server/preview-db.js",
+      "ready": "psql 'postgresql://root@localhost/house_app_preview?host=/var/run/postgresql' -Atqc 'SELECT 1'"
+    }
+  ]
+}

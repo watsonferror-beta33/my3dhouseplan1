@@ -1,0 +1,137 @@
+2026-12-08T11:21:57Z | INFO | START — House App v2 milestone 1 requested; repository inspected.
+2026-12-08T11:21:57Z | ERROR | BLOCKED — reference/prototype.html is absent; faithful builder extraction, seed generation, CDN selection, and source count verification require the original prototype.
+2026-12-08T11:46:21.394Z | INFO | Extraction started; reference/prototype.html is read-only input
+2026-12-08T11:46:21.482Z | ERROR | Extraction failed: Source count mismatch: stairs: 2 vs 3
+2026-12-08T11:46:45.976Z | INFO | Extraction started; reference/prototype.html is read-only input
+2026-12-08T11:46:46.082Z | INFO | Extraction milestone complete: all source/grep counts match; 140 ops, 119 furniture, 23 rooms, 11 viewpoints, 7 lights, 55 electrical points, 17 links
+2026-12-08T11:49:42.527Z | INFO | ADR: immutable prototype SHA-256 21b5a5c38e41b72c01c7cc0339ff5d88f68ee96f1ed3bda76b1e7e8f9170c70f; original helpers copied mechanically; VM captures named calls, direct surfaces and mesh mutations.
+2026-12-08T11:49:42.530Z | INFO | ADR: one Fastify 5 process, parameterized SQL, transactional seed initialization and project-row locks for version numbering; preview database uses a Unix socket only.
+2026-12-08T11:49:47.902Z | ERROR | API request failed
+2026-12-08T11:49:47.942Z | INFO | Database schema and seed initialized
+2026-12-08T11:49:47.948Z | INFO | Database schema and seed initialized
+2026-12-08T11:49:47.951Z | INFO | Database schema and seed initialized
+2026-12-08T11:49:48.016Z | INFO | Version created: 1
+2026-12-08T11:49:48.020Z | INFO | Version created: 2
+2026-12-08T11:49:48.021Z | INFO | Version created: 3
+2026-12-08T11:49:48.023Z | INFO | Version created: 4
+2026-12-08T11:49:48.025Z | INFO | Version created: 5
+2026-12-08T11:49:48.027Z | INFO | Version created: 6
+2026-12-08T11:49:48.029Z | INFO | Version created: 7
+2026-12-08T11:49:48.031Z | INFO | Version created: 8
+2026-12-08T11:50:29.773Z | INFO | Server startup
+2026-12-08T11:50:29.799Z | INFO | Database schema and seed initialized
+2026-12-08T11:50:29.846Z | INFO | Server ready
+2026-12-08T11:50:32.021Z | INFO | Server startup
+2026-12-08T11:50:32.023Z | ERROR | Server startup failed: DATABASE_URL is required.
+2026-12-08T11:50:32.402Z | ERROR | API request failed
+2026-12-08T11:50:32.425Z | INFO | Database schema and seed initialized
+2026-12-08T11:50:32.431Z | INFO | Database schema and seed initialized
+2026-12-08T11:50:32.433Z | INFO | Database schema and seed initialized
+2026-12-08T11:50:32.491Z | INFO | Version created: 1
+2026-12-08T11:50:32.493Z | INFO | Version created: 2
+2026-12-08T11:50:32.495Z | INFO | Version created: 3
+2026-12-08T11:50:32.499Z | INFO | Version created: 4
+2026-12-08T11:50:32.501Z | INFO | Version created: 5
+2026-12-08T11:50:32.502Z | INFO | Version created: 6
+2026-12-08T11:50:32.503Z | INFO | Version created: 7
+2026-12-08T11:50:32.505Z | INFO | Version created: 8
+2026-12-08T11:51:13.552Z | ERROR | API request failed
+2026-12-08T11:51:13.575Z | INFO | Database schema and seed initialized
+2026-12-08T11:51:13.580Z | INFO | Database schema and seed initialized
+2026-12-08T11:51:13.583Z | INFO | Database schema and seed initialized
+2026-12-08T11:51:13.642Z | INFO | Version created: 1
+2026-12-08T11:51:13.643Z | INFO | Version created: 2
+2026-12-08T11:51:13.645Z | INFO | Version created: 3
+2026-12-08T11:51:13.648Z | INFO | Version created: 4
+2026-12-08T11:51:13.650Z | INFO | Version created: 5
+2026-12-08T11:51:13.652Z | INFO | Version created: 6
+2026-12-08T11:51:13.653Z | INFO | Version created: 7
+2026-12-08T11:51:13.655Z | INFO | Version created: 8
+2026-12-08T11:51:14.278Z | INFO | Extraction started; reference/prototype.html is read-only input
+2026-12-08T11:51:14.371Z | INFO | Extraction milestone complete: all source/grep counts match; 140 ops, 119 furniture, 23 rooms, 11 viewpoints, 7 lights, 55 electrical points, 17 links
+2026-12-08T11:51:14.805Z | INFO | Milestone 1 API scaffold complete: transactional PostgreSQL schema/seeds, five JSON endpoints, 2-MiB validation, static placeholder and Three.js import map.
+2026-12-08T11:51:14.809Z | INFO | Preview readiness: exact configured command returned HTTP 200 for public Host homepage and /api/health on temporary port 3000; version 2 counts verified over HTTP. Browser and Preview tab not tested.
+2026-12-08T11:51:19.435Z | INFO | Milestone 1 verification complete: 13/13 tests passed with PostgreSQL integration enabled; syntax checks passed; deterministic extraction/replay and all 27 source/text counts passed; npm audit found 0 vulnerabilities. Preview configuration ready; no browser test performed.
+2026-12-08T11:51:53.377Z | INFO | Server startup
+2026-12-08T11:51:53.388Z | INFO | Database schema and seed initialized
+2026-12-08T11:51:53.428Z | INFO | Server ready
+2026-12-08T12:16:45.570Z | INFO | Extraction started; reference/prototype.html is read-only input
+2026-12-08T12:16:45.677Z | INFO | Extraction milestone complete: all source/grep counts match; 140 ops, 119 furniture, 23 rooms, 11 viewpoints, 7 lights, 55 electrical points, 17 links
+2026-12-08T12:16:46.183Z | ERROR | API request failed
+2026-12-08T12:16:46.608Z | INFO | START milestone 2: database-driven viewer, faithful prototype UI/controls and visual comparison requested. Prototype remains immutable; empty builder toolkit generated from original helpers; camera FOV 50 as explicitly requested.
+2026-12-08T12:17:47.561Z | ERROR | API request failed
+2026-12-08T12:17:47.596Z | INFO | Database schema and seed initialized
+2026-12-08T12:17:47.601Z | INFO | Database schema and seed initialized
+2026-12-08T12:17:47.604Z | INFO | Database schema and seed initialized
+2026-12-08T12:17:47.662Z | INFO | Version created: 1
+2026-12-08T12:17:47.664Z | INFO | Version created: 2
+2026-12-08T12:17:47.666Z | INFO | Version created: 3
+2026-12-08T12:17:47.667Z | INFO | Version created: 4
+2026-12-08T12:17:47.669Z | INFO | Version created: 5
+2026-12-08T12:17:47.670Z | INFO | Version created: 6
+2026-12-08T12:17:47.673Z | INFO | Version created: 7
+2026-12-08T12:17:47.675Z | INFO | Version created: 8
+2026-12-08T12:17:48.661Z | INFO | Server startup
+2026-12-08T12:17:48.671Z | INFO | Database schema and seed initialized
+2026-12-08T12:17:48.712Z | INFO | Server ready
+2026-12-08T12:26:31.242Z | ERROR | API request failed
+2026-12-08T12:26:31.265Z | INFO | Database schema and seed initialized
+2026-12-08T12:26:31.271Z | INFO | Database schema and seed initialized
+2026-12-08T12:26:31.273Z | INFO | Database schema and seed initialized
+2026-12-08T12:26:31.335Z | INFO | Version created: 1
+2026-12-08T12:26:31.337Z | INFO | Version created: 2
+2026-12-08T12:26:31.341Z | INFO | Version created: 3
+2026-12-08T12:26:31.343Z | INFO | Version created: 4
+2026-12-08T12:26:31.344Z | INFO | Version created: 5
+2026-12-08T12:26:31.346Z | INFO | Version created: 6
+2026-12-08T12:26:31.347Z | INFO | Version created: 7
+2026-12-08T12:26:31.349Z | INFO | Version created: 8
+2026-12-08T12:26:32.535Z | INFO | Milestone 2 implementation complete: database-only ops/furniture replay, 387 tagged furniture meshes, prototype-derived controls, stairs, electrical graphics, responsive UI, palette controls and loading/retry.
+2026-12-08T12:26:32.539Z | INFO | ADR: fixed FOV 50 follows explicit request; prototype uses FOV 80 in walk mode, so walking screenshots intentionally have tighter framing. Original reference checksum remains unchanged.
+2026-12-08T12:26:32.539Z | INFO | Milestone 2 browser verification: front door/living/kitchen/roof compared at 1280x720; v2 Wiring and v1 hidden Electrical passed; 375x812 touch joystick/look/pinch and 320/375/600 widths passed; no errors on successful pages; simulated failed fetch and Retry passed.
+2026-12-08T12:26:32.539Z | INFO | Milestone 2 live API verification: palette/setScene preserves camera position and rotation, 143 wire segments and 387 tagged meshes present, visibility controls and roomchange passed, all 1218 tracked geometries disposed. Both staircase ascents to roof also pass production-physics unit test.
+2026-12-08T12:27:16.709Z | INFO | Milestone 2 verified: 19/19 automated tests passed with PostgreSQL enabled, syntax checks passed, npm audit 0 vulnerabilities, reference SHA-256 unchanged. Preview config updated; exact start command and public Host tested on port 3000; Preview tab itself not driven.
+2026-12-08T12:32:03.640Z | INFO | Server startup
+2026-12-08T12:32:03.650Z | INFO | Database schema and seed initialized
+2026-12-08T12:32:03.691Z | INFO | Server ready
+2026-12-08T12:47:51.769Z | INFO | START — Milestone 3: project navigation, immutable version editing, furniture selection and sharing.
+2026-12-08T12:51:31.518Z | ERROR | API request failed
+2026-12-08T12:51:31.553Z | INFO | Database schema and seed initialized
+2026-12-08T12:51:31.558Z | INFO | Database schema and seed initialized
+2026-12-08T12:51:31.561Z | INFO | Database schema and seed initialized
+2026-12-08T12:51:31.617Z | INFO | Version created: 1
+2026-12-08T12:51:31.618Z | INFO | Version created: 2
+2026-12-08T12:51:31.620Z | INFO | Version created: 3
+2026-12-08T12:51:31.621Z | INFO | Version created: 4
+2026-12-08T12:51:31.623Z | INFO | Version created: 5
+2026-12-08T12:51:31.625Z | INFO | Version created: 6
+2026-12-08T12:51:31.627Z | INFO | Version created: 7
+2026-12-08T12:51:31.628Z | INFO | Version created: 8
+2026-12-08T12:51:38.242Z | INFO | Server startup
+2026-12-08T12:51:38.267Z | INFO | Database schema and seed initialized
+2026-12-08T12:51:38.307Z | INFO | Server ready
+2026-12-08T12:51:40.356Z | INFO | Server startup
+2026-12-08T12:51:40.380Z | INFO | Database schema and seed initialized
+2026-12-08T12:51:40.422Z | INFO | Server ready
+2026-12-08T12:52:11.366Z | INFO | Version created: 3
+2026-12-08T12:54:44.726Z | INFO | Version created: 3
+2026-12-08T12:57:20.421Z | INFO | Server startup
+2026-12-08T12:57:20.431Z | INFO | Database schema and seed initialized
+2026-12-08T12:57:20.471Z | INFO | Server ready
+2026-12-08T13:00:28.455Z | ERROR | API request failed
+2026-12-08T13:00:28.472Z | INFO | Database schema and seed initialized
+2026-12-08T13:00:28.478Z | INFO | Database schema and seed initialized
+2026-12-08T13:00:28.480Z | INFO | Database schema and seed initialized
+2026-12-08T13:00:28.553Z | INFO | Version created: 1
+2026-12-08T13:00:28.555Z | INFO | Version created: 2
+2026-12-08T13:00:28.560Z | INFO | Version created: 3
+2026-12-08T13:00:28.561Z | INFO | Version created: 4
+2026-12-08T13:00:28.563Z | INFO | Version created: 5
+2026-12-08T13:00:28.565Z | INFO | Version created: 6
+2026-12-08T13:00:28.566Z | INFO | Version created: 7
+2026-12-08T13:00:28.568Z | INFO | Version created: 8
+2026-12-08T13:00:29.949Z | INFO | Extraction started; reference/prototype.html is read-only input
+2026-12-08T13:00:30.099Z | INFO | Extraction milestone complete: all source/grep counts match; 140 ops, 119 furniture, 23 rooms, 11 viewpoints, 7 lights, 55 electrical points, 17 links
+2026-12-08T13:02:34.247Z | INFO | MILESTONE 3 COMPLETE — Home and project navigation, version switching without reload, live palette/furniture editing, immutable saves and sharing implemented. Isolated acceptance saved v3 green test: green terracotta, sofa +1 ft, one plant deleted; v1/v2 unchanged and copied URL opened v3 in viewing mode.
+2026-12-08T13:02:34.251Z | INFO | VERIFY — 38 tests passed, none skipped; syntax and smoke checks passed; 0 audit vulnerabilities; all 27 extraction counts match and reference hash unchanged; desktop WebGL and phone widths 320/375/600 passed. Original 50-degree requested FOV retained instead of prototype walking FOV 80, so exact visual equivalence is not claimed.
+2026-12-08T13:02:34.251Z | INFO | PREVIEW READY — Exact preview start command and public Host returned HTTP 200 on test port 3002; Preview tab itself not driven.
